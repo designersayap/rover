@@ -37,7 +37,7 @@
     display: block;
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.6);
+    background: var(--rv-backdrop);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     z-index: 998;
@@ -57,12 +57,14 @@
   right: var(--rv-space-md, 12px);
   bottom: var(--rv-space-md, 12px);
   width: var(--rv-sidepanel-width, 480px);
-  background: linear-gradient(to bottom, rgba(15, 15, 15, 0.94), rgba(10, 10, 10, 0.98));
+  color-scheme: var(--rv-color-scheme);
+  color: var(--rv-text-primary);
+  background: var(--rv-surface-glass);
   backdrop-filter: blur(24px) saturate(180%);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--rv-surface-glass-border);
   border-radius: var(--rv-radius-lg, 16px);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 16px 48px rgba(0, 0, 0, 0.65);
+  box-shadow: var(--rv-shd-panel);
   z-index: 55;
   display: flex;
   flex-direction: column;
@@ -77,7 +79,7 @@
   inset: 0;
   padding: 1px;
   border-radius: inherit;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.08) 20%, transparent 50%);
+  background: var(--rv-surface-glass-sheen);
   pointer-events: none;
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -114,8 +116,8 @@
     max-height: 85vh;
     border-radius: 20px 20px 0 0;
     border-left: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.7);
+    border-top: 1px solid var(--rv-surface-glass-border);
+    box-shadow: var(--rv-shd-sheet);
     z-index: 999;
     animation: rvSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   }
@@ -150,7 +152,7 @@
 .rv-sidepanelGrabHandle {
   width: 36px;
   height: 4px;
-  background: rgba(255, 255, 255, 0.25);
+  background: var(--rv-surface-tint-strong);
   border-radius: var(--rv-radius-full, 9999px);
 }
 

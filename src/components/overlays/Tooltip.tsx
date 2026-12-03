@@ -2,6 +2,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 export type TooltipPosition = 'top' | 'bottom' | 'left' | 'right';
 
@@ -22,6 +23,7 @@ export const Tooltip: React.FC<TooltipProps> = ({
   className = '',
   zIndex = 10030,
 }) => {
+  const brand = useRoverBrand();
   const [isVisible, setIsVisible] = useState(false);
   const [tooltipStyle, setTooltipStyle] = useState<React.CSSProperties>({
     top: -9999,
@@ -130,6 +132,7 @@ export const Tooltip: React.FC<TooltipProps> = ({
           <div
             ref={tooltipRef}
             className={`rv-tooltip ${className}`.trim()}
+            data-rv-brand={brand}
             style={tooltipStyle}
             role="tooltip"
           >

@@ -90,12 +90,12 @@
     margin-right: 0;
     margin-bottom: var(--rv-space-md);
     margin-left: var(--rv-space-md);
-    background: linear-gradient(to bottom, rgba(15, 15, 15, 0.9), rgba(10, 10, 10, 1));
+    background: var(--rv-surface-glass);
     backdrop-filter: blur(24px) saturate(180%);
     -webkit-backdrop-filter: blur(24px) saturate(180%);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--rv-surface-glass-border);
     border-radius: var(--rv-radius-lg);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    box-shadow: var(--rv-shd-panel);
     display: flex;
     flex: 1;
     overflow: hidden;
@@ -110,7 +110,7 @@
     inset: 0;
     padding: 1px;
     border-radius: inherit;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.1) 20%, transparent 50%);
+    background: var(--rv-surface-glass-sheen);
     pointer-events: none;
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -167,11 +167,11 @@
 }
 
 .rv-sidebarRailItem:hover {
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-sidebarRailItemActive {
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-sidebarRailIndicator {
@@ -180,7 +180,7 @@
     left: calc((100% - 68px) / 2);
     width: 68px;
     height: 68px;
-    background: var(--rv-neutral-400);
+    background: var(--rv-bg-hover);
     border-radius: var(--rv-radius-md);
     transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     pointer-events: none;
@@ -230,7 +230,7 @@
 
 .rv-sidebarSectionHeader {
     padding: var(--rv-space-md) 0;
-    color: var(--rv-neutral-200);
+    color: var(--rv-text-muted);
     text-transform: uppercase;
     letter-spacing: 0.05em;
     font-size: 10px;
@@ -252,7 +252,7 @@
 }
 
 .rv-treeRowActive {
-    background: var(--rv-neutral-400);
+    background: var(--rv-bg-hover);
 }
 
 .rv-treeGroup {
@@ -434,8 +434,8 @@
     min-height: 50vh;
     border-radius: var(--rv-radius-lg);
     background: var(--rv-neutral-500);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--rv-surface-glass-border);
+    box-shadow: var(--rv-shd-pop);
     transform: translateY(120%);
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s;
     opacity: 0;

@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 export type ModalSize = 'sm' | 'md' | 'lg' | 'xl' | 'full';
 
@@ -37,6 +38,7 @@ export const Modal = React.forwardRef<HTMLDivElement, ModalProps>(
     },
     ref
   ) => {
+    const brand = useRoverBrand();
     const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
@@ -96,6 +98,7 @@ export const Modal = React.forwardRef<HTMLDivElement, ModalProps>(
     return createPortal(
       <div
         className={`rv-modalOverlay ${overlayClassName}`.trim()}
+        data-rv-brand={brand}
         onClick={() => {
           if (closeOnOverlayClick && onClose) {
             onClose();

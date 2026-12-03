@@ -10,6 +10,7 @@ import React, {
   useId,
 } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 interface PopoverContextValue {
   isOpen: boolean;
@@ -74,6 +75,7 @@ export const Popover = React.forwardRef<HTMLDivElement, PopoverProps>(
     },
     ref
   ) => {
+    const brand = useRoverBrand();
     // Check if this is used in compound mode
     const isExplicitLegacy = legacyIsOpen !== undefined || position !== undefined || onClose !== undefined;
 
@@ -194,6 +196,7 @@ export const Popover = React.forwardRef<HTMLDivElement, PopoverProps>(
       <PopoverContext.Provider value={contextValue}>
         <div
           className={`rv-popoverOverlay ${overlayClassName}`.trim()}
+          data-rv-brand={brand}
           onClick={onClose}
           style={{ pointerEvents: onClose ? 'auto' : 'none', zIndex: backdropZIndex }}
           aria-hidden="true"
@@ -201,6 +204,7 @@ export const Popover = React.forwardRef<HTMLDivElement, PopoverProps>(
         <div
           ref={ref}
           className={`rv-popoverContainer ${isMenuVariant ? 'rv-popoverMenu' : ''} ${className}`.trim()}
+          data-rv-brand={brand}
           style={popoverStyle}
           onClick={(e) => e.stopPropagation()}
           data-builder-ui={dataBuilderUi ? 'true' : undefined}
@@ -323,6 +327,7 @@ export const PopoverContent = React.forwardRef<HTMLDivElement, PopoverContentPro
     },
     forwardedRef
   ) => {
+    const brand = useRoverBrand();
     const context = usePopover();
     const isOpen = context?.isOpen ?? true;
     const closePopover = context?.closePopover ?? (() => {});
@@ -472,6 +477,7 @@ export const PopoverContent = React.forwardRef<HTMLDivElement, PopoverContentPro
         aria-modal="true"
         tabIndex={-1}
         className={`rv-popoverContainer ${className}`.trim()}
+        data-rv-brand={brand}
         style={triggerRef?.current ? positionStyle : style}
         onClick={(e) => e.stopPropagation()}
         {...props}

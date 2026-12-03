@@ -250,7 +250,7 @@
 /* Text Colors */
 .rv-textDefault { color: var(--rv-text-default); }
 .rv-textSubtle { color: var(--rv-neutral-100); }
-.rv-textMuted { color: var(--rv-neutral-200); }
+.rv-textMuted { color: var(--rv-text-muted); }
 .rv-textBrand { color: var(--rv-brand-primary); }
 .rv-textSuccess { color: var(--rv-success); }
 .rv-textDanger { color: var(--rv-danger); }

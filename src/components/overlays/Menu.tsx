@@ -10,6 +10,7 @@ import React, {
   useId,
 } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 interface MenuContextValue {
   isOpen: boolean;
@@ -182,6 +183,7 @@ export const MenuContent = React.forwardRef<HTMLDivElement, MenuContentProps>(
     },
     forwardedRef
   ) => {
+    const brand = useRoverBrand();
     const { isOpen, closeMenu, triggerRef, contentRef, menuId } = useMenu();
     const [mounted, setMounted] = useState(false);
     const [positionStyle, setPositionStyle] = useState<React.CSSProperties>({});
@@ -329,6 +331,7 @@ export const MenuContent = React.forwardRef<HTMLDivElement, MenuContentProps>(
         aria-orientation="vertical"
         tabIndex={-1}
         className={`rv-popoverContainer rv-popoverMenu ${className}`.trim()}
+        data-rv-brand={brand}
         style={positionStyle}
         onClick={(e) => e.stopPropagation()}
         {...props}

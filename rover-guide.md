@@ -55,6 +55,9 @@ Rover's theme styling is driven by CSS variables under `data-rv-brand` scopes. I
 <!-- Switch to Apollo Brand -->
 <body data-rv-brand="apollo">
 
+<!-- Switch to Kasta Brand (Light Mode) -->
+<body data-rv-brand="kasta">
+
 <!-- Scoped Sub-Tree (e.g., brand preview inside an editor canvas) -->
 <div data-rv-brand="apollo">...</div>
 ```
@@ -63,8 +66,9 @@ Rover's theme styling is driven by CSS variables under `data-rv-brand` scopes. I
 
 | Brand | Font Family | Style Aesthetic | Primary Accent | Base Tone |
 | :--- | :--- | :--- | :--- | :--- |
-| **`lunar`** (default) | `'Plus Jakarta Sans'` | Soft, rounded, deep dark | `#1976d2` (Blue) | `#121212` |
-| **`apollo`** | `'Inter'` | Sharp, tech-forward, slate | `#9333ea` (Purple) | `#121212` |
+| **`lunar`** (default) | `'Plus Jakarta Sans'` | Soft, rounded, pure dark | `#4338CA` (Indigo) | `#121212` |
+| **`apollo`** | `'Plus Jakarta Sans'` | Sharp, tech-forward, dark | `#00488A` (Blue) | `#121212` |
+| **`kasta`** | `'Plus Jakarta Sans'` | Clean, balanced, sage light | `#047857` (Emerald) | `#F2F7F4` |
 
 ### Core Design Tokens Reference (`--rv-*`)
 

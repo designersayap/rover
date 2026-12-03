@@ -49,7 +49,7 @@
 
 .rv-topbarLogo {
     padding: 0;
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     font-weight: var(--rv-font-weight-bold);
     font-size: var(--rv-font-size-md);
 }

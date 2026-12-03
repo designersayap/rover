@@ -51,14 +51,14 @@
 
 /* When Stack is Expanded */
 .rv-notificationStack--expanded .rv-notificationCard {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    box-shadow: var(--rv-shadow-md);
 }
 
 
 /* Stack Container Hover */
 .rv-notificationStack:hover .rv-notificationCard {
     border-color: var(--rv-neutral-200);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    box-shadow: var(--rv-shd-pop);
 }
 
 /* 3D Stacking Layers (Strictly BOTTOM-ONLY when NOT expanded) */
@@ -73,14 +73,14 @@
     left: 8px;
     right: 8px;
     background: var(--rv-neutral-500);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--rv-surface-glass-border);
     border-radius: var(--rv-radius-lg);
     z-index: -1;
     /* Behind all content in the stack */
     pointer-events: none;
     transition: all 0.3s ease;
     opacity: 1;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    box-shadow: var(--rv-shadow-sm);
 }
 
 .rv-notificationStack:not(.rv-notificationStack--expanded)::after {
@@ -137,7 +137,7 @@
 
 /* Actions */
 .rv-notificationCardAction {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--rv-surface-tint);
     border: none;
     border-radius: var(--rv-radius-round);
     width: 20px;
@@ -145,7 +145,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     opacity: 0;
@@ -161,7 +161,7 @@
 }
 
 .rv-notificationCardAction:hover {
-    background: rgba(255, 255, 255, 0.2);
+    background: var(--rv-surface-tint-strong);
     opacity: 1 !important;
 }
 
@@ -171,9 +171,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--rv-surface-tint-subtle);
     border-radius: var(--rv-radius-round);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     opacity: 0.6;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: absolute;
@@ -183,12 +183,12 @@
 
 .rv-notificationCard:hover .rv-notificationExpandIcon {
     opacity: 0.8;
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--rv-surface-tint);
     transform: translateX(-24px);
 }
 
 .rv-notificationExpandIcon:hover {
-    background: rgba(255, 255, 255, 0.2);
+    background: var(--rv-surface-tint-strong);
     opacity: 1;
 }
 
@@ -204,7 +204,7 @@
 .rv-notificationCardTitle {
     font-size: var(--rv-font-size-sm);
     font-weight: var(--rv-font-weight-bold);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     margin: var(--rv-space-sm) 0 var(--rv-space-xs) 0;
 }
 

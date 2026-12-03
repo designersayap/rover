@@ -16,7 +16,7 @@
     height: var(--rv-h-btn);
     padding: 0 var(--rv-space-md);
     gap: var(--rv-space-sm);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     background: transparent;
     user-select: none;
 }
@@ -33,7 +33,7 @@
 }
 
 .rv-btnPrimary:hover:not(:disabled) {
-    background-color: var(--rv-neutral-400);
+    background-color: color-mix(in srgb, var(--rv-neutral-300) 90%, var(--rv-black));
 }
 
 .rv-btnPrimary:active:not(:disabled),
@@ -41,7 +41,7 @@
 .rv-btnPrimary.rv-isActive,
 .rv-btnPrimary.rv-btnActive,
 .rv-btnPrimary[aria-expanded="true"] {
-    background-color: var(--rv-neutral-400);
+    background-color: color-mix(in srgb, var(--rv-neutral-300) 82%, var(--rv-black));
     box-shadow: var(--rv-shd-active);
     transform: translateY(1px);
 }
@@ -68,11 +68,13 @@
 
 .rv-btnBrand {
     background-color: var(--rv-brand-primary);
-    box-shadow: 0 2px var(--rv-space-xs) rgba(0, 0, 100, .2);
+    color: var(--rv-white);
+    box-shadow: 0 2px var(--rv-space-xs) color-mix(in srgb, var(--rv-brand-primary) 28%, transparent);
 }
 
 .rv-btnBrand:hover:not(:disabled) {
     background-color: var(--rv-brand-primary-hover);
+    color: var(--rv-white);
 }
 
 .rv-btnBrand:active:not(:disabled),
@@ -81,6 +83,7 @@
 .rv-btnBrand.rv-btnActive,
 .rv-btnBrand[aria-expanded="true"] {
     background-color: var(--rv-brand-primary-active);
+    color: var(--rv-white);
     box-shadow: var(--rv-shd-active);
     transform: translateY(1px);
 }
@@ -113,8 +116,8 @@
 }
 
 .rv-btnGhost:hover:not(:disabled) {
-    color: var(--rv-white);
-    background: var(--rv-neutral-400);
+    color: var(--rv-text-primary);
+    background: var(--rv-bg-hover);
 }
 
 .rv-btnGhost:active:not(:disabled),
@@ -122,9 +125,9 @@
 .rv-btnGhost.rv-isActive,
 .rv-btnGhost.rv-btnActive,
 .rv-btnGhost[aria-expanded="true"] {
-    background: var(--rv-neutral-400);
-    box-shadow: inset 0 2px var(--rv-space-xs) 0 rgba(0, 0, 0, 0.25);
-    color: var(--rv-white);
+    background: var(--rv-bg-hover);
+    box-shadow: var(--rv-shd-active);
+    color: var(--rv-text-primary);
 }
 
 /* Button & Icon Helpers */
@@ -219,8 +222,8 @@ form {
     font-family: var(--rv-font-family-default) !important;
     outline: none;
     transition: all .2s;
-    background: color-mix(in srgb, var(--rv-neutral-400) 25%, transparent);
-    color: var(--rv-white);
+    background: var(--rv-input-bg);
+    color: var(--rv-text-primary);
     border: 1px solid var(--rv-bdr);
     box-shadow: none;
     padding: 0 var(--rv-space-md);
@@ -295,8 +298,8 @@ input[type="number"] {
 }
 
 .rv-stepperBtn:hover {
-    color: var(--rv-white);
-    background: var(--rv-neutral-400);
+    color: var(--rv-text-primary);
+    background: var(--rv-bg-hover);
 }
 
 .rv-stepperBtn:active {
@@ -304,7 +307,7 @@ input[type="number"] {
 }
 
 .rv-formInputHelper {
-    color: var(--rv-neutral-200);
+    color: var(--rv-text-muted);
     font-size: var(--rv-font-size-sm);
 }
 
@@ -336,7 +339,7 @@ input[type="number"] {
     font-family: inherit;
     padding: var(--rv-space-sm) var(--rv-space-md);
     min-height: 120px;
-    background: color-mix(in srgb, var(--rv-neutral-400) 25%, transparent);
+    background: var(--rv-input-bg);
 }
 
 .rv-formSelect {
@@ -344,8 +347,8 @@ input[type="number"] {
     appearance: none;
     -webkit-appearance: none;
     -moz-appearance: none;
-    background-color: color-mix(in srgb, var(--rv-neutral-400) 25%, transparent);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23a0a0a0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-color: var(--rv-input-bg);
+    background-image: var(--rv-select-chevron);
     background-repeat: no-repeat;
     background-position: right 10px center;
     background-size: 14px 14px;
@@ -355,7 +358,7 @@ input[type="number"] {
 
 .rv-formSelect option {
     background: var(--rv-neutral-400);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     font-family: var(--rv-font-family-default) !important;
 }
 
@@ -458,7 +461,7 @@ input[type="number"] {
 
 .rv-radioOption:hover,
 .rv-radioOptionSelected {
-    background: var(--rv-neutral-400);
+    background: var(--rv-bg-hover);
     border-color: var(--rv-neutral-300);
 }
 
@@ -473,7 +476,7 @@ input[type="number"] {
     background: var(--rv-neutral-400);
     border: 1px solid var(--rv-bdr);
     border-radius: var(--rv-radius-xs);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     cursor: pointer;
     transition: all 0.2s;
 }
@@ -501,7 +504,7 @@ input[type="number"] {
 }
 
 .rv-colorSwatchActive {
-    border-color: var(--rv-white);
+    border-color: var(--rv-text-primary);
     transform: scale(1.1);
 }
 
@@ -552,7 +555,7 @@ input[type="number"] {
 .rv-listItemTitle {
     font-weight: var(--rv-font-weight-medium);
     font-size: var(--rv-font-size-md);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     line-height: var(--rv-lh-tight);
 }
 
@@ -569,8 +572,8 @@ input[type="number"] {
 .rv-listItem:has([aria-expanded="true"]),
 .rv-listItem[aria-expanded="true"],
 .rv-listItem.apl-isSubmenuActive {
-    background: rgba(255, 255, 255, 0.12);
-    color: var(--rv-white);
+    background: var(--rv-surface-tint);
+    color: var(--rv-text-primary);
 }
 
 .rv-listItemIcon {
@@ -647,7 +650,7 @@ input[type="number"] {
 .apl-promptCheckIcon {
     width: 14px;
     height: 14px;
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     flex-shrink: 0;
 }
 
@@ -677,7 +680,7 @@ input[type="number"] {
 .rv-cardRow:has(.apl-menuOpen),
 .rv-cardRow:has([aria-expanded="true"]),
 .rv-cardRow.rv-cardRowSelected {
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--rv-surface-tint-subtle);
 }
 
 .rv-cardRowLeft {
@@ -698,7 +701,7 @@ input[type="number"] {
 .rv-cardRowTitle {
     font-size: var(--rv-font-size-sm);
     font-weight: var(--rv-font-weight-bold);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     line-height: var(--rv-lh-tight);
     white-space: nowrap;
     overflow: hidden;
@@ -877,7 +880,7 @@ input[type="number"] {
     justify-content: center;
     overflow: hidden;
     background: var(--rv-neutral-400);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     font-weight: var(--rv-font-weight-bold);
     font-size: var(--rv-font-size-xs);
     user-select: none;
@@ -989,7 +992,7 @@ input[type="number"] {
 
 .rv-chip:hover {
     background: var(--rv-neutral-300);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     border-color: var(--rv-neutral-200);
 }
 
@@ -1048,7 +1051,7 @@ input[type="number"] {
 .rv-dropzoneTitle {
     font-size: var(--rv-font-size-md);
     font-weight: var(--rv-font-weight-medium);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-dropzoneHint {
@@ -1097,7 +1100,7 @@ input[type="number"] {
 .rv-dropzoneCardTitle {
     font-size: var(--rv-font-size-md);
     font-weight: var(--rv-font-weight-medium);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     line-height: var(--rv-lh-tight);
     white-space: nowrap;
     overflow: hidden;
@@ -1135,7 +1138,7 @@ input[type="number"] {
     justify-content: center;
     cursor: pointer;
     padding: 0;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+    box-shadow: var(--rv-shadow-sm);
     transition: all 0.15s ease;
     z-index: 2;
 }
@@ -1183,8 +1186,8 @@ input[type="number"] {
     height: 18px;
     border-radius: var(--rv-radius-round);
     background: var(--rv-neutral-400);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    color: var(--rv-white);
+    border: 1px solid var(--rv-surface-tint-strong);
+    color: var(--rv-text-primary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1215,7 +1218,12 @@ input[type="number"] {
 .rv-splitBtnMain {
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
-    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    border-right: 1px solid var(--rv-divider-subtle);
+}
+
+.rv-splitBtnMain.rv-btnBrand,
+.rv-splitBtnMain.rv-btnDanger {
+    border-right-color: rgba(255, 255, 255, 0.24);
 }
 
 .rv-splitBtnToggle {
@@ -1243,7 +1251,7 @@ input[type="number"] {
     border: 1px solid var(--rv-neutral-300);
     border-radius: var(--rv-radius-sm);
     padding: 0 36px 0 34px;
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     font-size: var(--rv-font-size-sm);
     font-family: var(--rv-font-family-default);
     outline: none;
@@ -1478,15 +1486,15 @@ input[type="number"] {
 }
 
 .rv-mediaCardList:hover {
-    background: var(--rv-neutral-400);
+    background: var(--rv-bg-hover);
     border-color: var(--rv-neutral-300);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-mediaCardList.rv-mediaCardSelected {
-    background: var(--rv-neutral-400);
+    background: var(--rv-bg-hover);
     border-color: var(--rv-brand-primary);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-mediaCardList .rv-mediaCardThumbWrapper {
@@ -1527,7 +1535,7 @@ input[type="number"] {
 
 .rv-mediaCardSubtitle {
     font-size: var(--rv-font-size-xs);
-    color: var(--rv-neutral-200);
+    color: var(--rv-text-muted);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -1587,7 +1595,7 @@ input[type="number"] {
     margin: 0;
     font-size: var(--rv-font-size-lg);
     font-weight: var(--rv-font-weight-medium);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-sectionSubtitle {
@@ -1653,11 +1661,11 @@ input[type="number"] {
 }
 
 .rv-tab:hover {
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-tabActive {
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     font-weight: var(--rv-font-weight-bold);
 }
 

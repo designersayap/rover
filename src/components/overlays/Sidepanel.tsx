@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 export interface SidepanelProps {
   open?: boolean;
@@ -30,6 +31,7 @@ export function Sidepanel({
   ariaLabel = 'Details Sidepanel',
   customHeader,
 }: SidepanelProps) {
+  const brand = useRoverBrand();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -57,12 +59,14 @@ export function Sidepanel({
       {/* Mobile Backdrop Overlay */}
       <div
         className="rv-sidepanelBackdrop"
+        data-rv-brand={brand}
         onClick={onClose}
         aria-hidden="true"
       />
 
       <aside
         className={`rv-sidepanel ${className}`.trim()}
+        data-rv-brand={brand}
         style={style}
         aria-label={ariaLabel}
       >

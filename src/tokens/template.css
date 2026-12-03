@@ -123,6 +123,28 @@
    /* 7e. GEOMETRY ALIASES */
    --rv-radius-full: 9999px;
 
+   /* 7f. GLASS, OVERLAY & INTERACTION TOKENS
+      Swap these for light glass, emerald/slate tints, and lighter backdrops
+      when authoring a light-mode brand theme (see kasta.css). */
+   --rv-color-scheme: dark;
+   --rv-bg-hover: var(--rv-neutral-400);
+   --rv-input-bg: color-mix(in srgb, var(--rv-neutral-400) 25%, transparent);
+   --rv-surface-glass: linear-gradient(to bottom, rgba(15, 15, 15, 0.94), rgba(10, 10, 10, 0.98));
+   --rv-surface-glass-border: rgba(255, 255, 255, 0.08);
+   --rv-surface-glass-sheen: linear-gradient(135deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.08) 20%, transparent 50%);
+   --rv-surface-floating: rgba(30, 30, 30, 0.85);
+   --rv-surface-pill: rgba(0, 0, 0, 0.85);
+   --rv-surface-tint-subtle: rgba(255, 255, 255, 0.06);
+   --rv-surface-tint: rgba(255, 255, 255, 0.12);
+   --rv-surface-tint-strong: rgba(255, 255, 255, 0.2);
+   --rv-divider-subtle: rgba(255, 255, 255, 0.12);
+   --rv-backdrop: rgba(0, 0, 0, 0.6);
+   --rv-tooltip-bg: var(--rv-neutral-500);
+   --rv-tooltip-text: var(--rv-white);
+   --rv-shd-panel: 0 8px 32px rgba(0, 0, 0, 0.5), 0 16px 48px rgba(0, 0, 0, 0.65);
+   --rv-shd-sheet: 0 -10px 40px rgba(0, 0, 0, 0.7);
+   --rv-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23a0a0a0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
    /* --------------------------------------------------------------------------
        8. SPACING SCALE & LAYOUT DIMENSIONS
        -------------------------------------------------------------------------- */

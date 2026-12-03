@@ -1,6 +1,12 @@
 'use client';
 
-import React from 'react';
+import React, { createContext, useContext } from 'react';
+
+const BrandContext = createContext<string | undefined>(undefined);
+
+export function useRoverBrand(): string | undefined {
+  return useContext(BrandContext);
+}
 
 export interface AppShellProps extends React.HTMLAttributes<HTMLDivElement> {
   children?: React.ReactNode;
@@ -10,15 +16,20 @@ export interface AppShellProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export const AppShell = React.forwardRef<HTMLDivElement, AppShellProps>(
   ({ children, className = '', brand, ...props }, ref) => {
+    const inheritedBrand = useContext(BrandContext);
+    const resolvedBrand = brand ?? inheritedBrand;
+
     return (
-      <div
-        ref={ref}
-        className={`rv-container ${className}`.trim()}
-        data-rv-brand={brand}
-        {...props}
-      >
-        {children}
-      </div>
+      <BrandContext.Provider value={resolvedBrand}>
+        <div
+          ref={ref}
+          className={`rv-container ${className}`.trim()}
+          data-rv-brand={resolvedBrand}
+          {...props}
+        >
+          {children}
+        </div>
+      </BrandContext.Provider>
     );
   }
 );

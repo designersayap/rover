@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useRoverBrand } from '../shell/AppShell';
 
 export interface MobileSidebarDrawerProps {
   isOpen: boolean;
@@ -28,6 +29,7 @@ export const MobileSidebarDrawer: React.FC<MobileSidebarDrawerProps> = ({
   style,
   'aria-label': ariaLabel = 'Navigation drawer',
 }) => {
+  const brand = useRoverBrand();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -60,6 +62,7 @@ export const MobileSidebarDrawer: React.FC<MobileSidebarDrawerProps> = ({
   return createPortal(
     <div
       className={`rv-mobileSidebarOverlay rv-mobileSidebarOpen ${overlayClassName} ${className}`.trim()}
+      data-rv-brand={brand}
       onClick={onClose}
       role="dialog"
       aria-modal="true"

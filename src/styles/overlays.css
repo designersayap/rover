@@ -16,8 +16,8 @@
 
 .rv-tooltip {
     position: absolute;
-    background-color: var(--rv-neutral-500);
-    color: var(--rv-white);
+    background-color: var(--rv-tooltip-bg);
+    color: var(--rv-tooltip-text);
     padding: var(--rv-space-xs) var(--rv-space-sm);
     border-radius: var(--rv-radius-sm);
     font-family: var(--rv-font-family-default);
@@ -51,6 +51,8 @@
 }
 
 .rv-popoverContainer {
+    color-scheme: var(--rv-color-scheme);
+    color: var(--rv-text-primary);
     background: var(--rv-neutral-500);
     border: 1px solid var(--rv-bdr);
     border-radius: var(--rv-radius-lg);
@@ -145,12 +147,12 @@
 .rv-popoverTitle {
     font-size: var(--rv-font-size-lg);
     font-weight: var(--rv-font-weight-bold);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
 }
 
 .rv-popoverProperties {
     gap: var(--rv-space-lg);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     position: relative;
     display: flex;
     flex-direction: column;
@@ -199,16 +201,16 @@
 }
 
 .rv-floatingActionBar {
-    background: rgba(30, 30, 30, 0.85);
+    background: var(--rv-surface-floating);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--rv-surface-glass-border);
     border-radius: var(--rv-radius-lg);
     padding: var(--rv-space-sm) var(--rv-space-md);
     display: flex;
     align-items: center;
     gap: var(--rv-space-md);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    box-shadow: var(--rv-shd-pop);
     min-width: 200px;
 }
 
@@ -223,7 +225,7 @@
 .rv-floatingActionBarDivider {
     width: 1px;
     height: 16px;
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--rv-divider-subtle);
 }
 
 @keyframes rv-slideUpFade {
@@ -357,7 +359,7 @@
 .rv-toolbarDivider {
     width: 1px;
     height: 20px;
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--rv-divider-subtle);
     margin: 0 var(--rv-space-xs);
 }
 
@@ -368,14 +370,15 @@
     left: 50%;
     transform: translateX(-50%);
     z-index: 999999;
-    background: rgba(0, 0, 0, 0.85);
+    background: var(--rv-surface-pill);
+    color: var(--rv-white);
     backdrop-filter: blur(8px);
     padding: 6px 12px;
     border-radius: var(--rv-radius-round);
     display: flex;
     gap: var(--rv-space-sm);
     align-items: center;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: var(--rv-shd-pop);
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
@@ -400,7 +403,7 @@
     position: fixed;
     inset: 0;
     z-index: 10000;
-    background: rgba(0, 0, 0, 0.65);
+    background: var(--rv-backdrop);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     display: flex;
@@ -412,6 +415,8 @@
 }
 
 .rv-modalContainer {
+    color-scheme: var(--rv-color-scheme);
+    color: var(--rv-text-primary);
     background: var(--rv-neutral-400);
     border: 1px solid var(--rv-bdr);
     border-radius: var(--rv-radius-md);
@@ -468,7 +473,7 @@
 .rv-modalTitle {
     font-size: var(--rv-font-size-lg);
     font-weight: var(--rv-font-weight-bold);
-    color: var(--rv-white);
+    color: var(--rv-text-primary);
     margin: 0;
     line-height: var(--rv-lh-snug);
 }

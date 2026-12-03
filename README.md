@@ -68,6 +68,9 @@ Brands are scoped using the `data-rv-brand` attribute on `<html>`, `<body>`, or 
 <!-- Switch to Apollo Brand -->
 <body data-rv-brand="apollo">
 
+<!-- Switch to Kasta Brand (Light Mode) -->
+<body data-rv-brand="kasta">
+
 <!-- Nested Preview (e.g. previewing another brand inside a canvas) -->
 <div data-rv-brand="apollo">
     ...
@@ -102,7 +105,7 @@ If no `data-rv-brand` attribute is specified, Rover automatically defaults to th
 
 ## Project Structure
 
-- `src/tokens/`: Brand identity definitions (`lunar.css`, `apollo.css`, `template.css`) including spacing scale, layout dimensions, and component aliases.
+- `src/tokens/`: Brand identity definitions (`lunar.css`, `apollo.css`, `kasta.css`, `template.css`) including spacing scale, layout dimensions, and component aliases.
 - `src/base.css`: Layout primitives, flex/grid helpers, and atomic utility classes.
 - `src/shell.css`: App containers, canvas viewport, and workspace interaction states.
 - `src/sidebar.css`: Floating sidebar, rails, tree layers, and tab modules.

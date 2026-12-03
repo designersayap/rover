@@ -15,6 +15,7 @@
     },
     "./styles": "./src/styles/index.css",
     "./styles/*": "./src/styles/*",
+    "./tokens/*.css": "./src/tokens/*.css",
     "./tokens/*": "./src/tokens/*.css",
     "./src/*": "./src/*",
     "./package.json": "./package.json"

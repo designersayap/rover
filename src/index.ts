@@ -2,6 +2,7 @@
 export {
   AppShell,
   MainContent,
+  useRoverBrand,
 } from './components/shell/AppShell';
 
 export type {
