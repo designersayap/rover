@@ -15,13 +15,13 @@
     /* 2. BRAND NEUTRAL PALETTE (Sage-Tinted Light Hierarchy) */
     --rv-white: #ffffff;
     --rv-black: #071611;
-    --rv-neutral-50: #0B221A;
-    --rv-neutral-75: #2B443B;
-    --rv-neutral-100: #526B61;
-    --rv-neutral-200: #B6C9C0;
-    --rv-neutral-300: #E3ECE8;
+    --rv-neutral-50: #171A19;
+    --rv-neutral-75: #444846;
+    --rv-neutral-100: #6B706E;
+    --rv-neutral-200: #C4C8C6;
+    --rv-neutral-300: #E7E9E8;
     --rv-neutral-400: #FFFFFF;
-    --rv-neutral-500: #F2F7F4;
+    --rv-neutral-500: #F6F7F6;
 
     /* 3. BRAND STATUS SIGNALS (Harmonized with Emerald on Light Surfaces) */
     --rv-danger: #BE123C;
