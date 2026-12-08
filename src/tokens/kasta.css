@@ -12,16 +12,16 @@
     --rv-brand-primary-light: #059669;
     --rv-brand-primary-subtle: #D1FAE5;
 
-    /* 2. BRAND NEUTRAL PALETTE (Cool Slate Dark Tone) */
+    /* 2. BRAND NEUTRAL PALETTE (Pure Neutral Light Hierarchy) */
     --rv-white: #ffffff;
-    --rv-black: #000000;
-    --rv-neutral-50: #ffffff;
-    --rv-neutral-75: #d1d1d1;
-    --rv-neutral-100: #a0a0a0;
-    --rv-neutral-200: #404040;
-    --rv-neutral-300: #2b2b2b;
-    --rv-neutral-400: #1e1e1e;
-    --rv-neutral-500: #121212;
+    --rv-black: #0a0a0a;
+    --rv-neutral-50: #171717;
+    --rv-neutral-75: #404040;
+    --rv-neutral-100: #737373;
+    --rv-neutral-200: #d4d4d4;
+    --rv-neutral-300: #e5e5e5;
+    --rv-neutral-400: #ffffff;
+    --rv-neutral-500: #f5f5f5;
 
     /* 3. BRAND STATUS SIGNALS (Harmonized with Emerald on Light Surfaces) */
     --rv-danger: #BE123C;
