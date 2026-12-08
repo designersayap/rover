@@ -1,7 +1,7 @@
 /* ==========================================================================
    PURPOSE: Brand - Kasta (Emerald Light Mode)
-   Complete brand identity: Emerald primary (#047857), sage-tinted light
-   neutrals, harmonized botanical status signals, and crisp light elevation.
+   Complete brand identity: Emerald primary (#047857), pure neutral light
+   hierarchy, harmonized botanical status signals, and crisp light elevation.
    ========================================================================== */
 
 [data-rv-brand="kasta"] {
@@ -12,16 +12,16 @@
     --rv-brand-primary-light: #059669;
     --rv-brand-primary-subtle: #D1FAE5;
 
-    /* 2. BRAND NEUTRAL PALETTE (Sage-Tinted Light Hierarchy) */
+    /* 2. BRAND NEUTRAL PALETTE (Pure Neutral Light Hierarchy) */
     --rv-white: #ffffff;
-    --rv-black: #071611;
-    --rv-neutral-50: #171A19;
-    --rv-neutral-75: #444846;
-    --rv-neutral-100: #6B706E;
-    --rv-neutral-200: #C4C8C6;
-    --rv-neutral-300: #E7E9E8;
-    --rv-neutral-400: #FFFFFF;
-    --rv-neutral-500: #F6F7F6;
+    --rv-black: #0a0a0a;
+    --rv-neutral-50: #171717;
+    --rv-neutral-75: #404040;
+    --rv-neutral-100: #737373;
+    --rv-neutral-200: #d4d4d4;
+    --rv-neutral-300: #e5e5e5;
+    --rv-neutral-400: #ffffff;
+    --rv-neutral-500: #f5f5f5;
 
     /* 3. BRAND STATUS SIGNALS (Harmonized with Emerald on Light Surfaces) */
     --rv-danger: #BE123C;
@@ -61,16 +61,16 @@
     --rv-radius-round: 9999px;
     --rv-brand-radius-button: var(--rv-radius-button);
 
-    /* 6. BRAND ELEVATION & SHADOWS (Emerald-tinted soft light shadows) */
-    --rv-shd-btn: 0 1px 2px rgba(6, 46, 33, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-    --rv-shd-active: inset 0 2px 4px rgba(6, 46, 33, 0.14);
-    --rv-shd-input: inset 0 1px 2px rgba(6, 46, 33, 0.06);
-    --rv-shd-pop: 0 10px 28px rgba(6, 46, 33, 0.12), 0 2px 6px rgba(6, 46, 33, 0.06), 0 0 0 1px rgba(4, 120, 87, 0.08);
-    --rv-shadow-md: 0 4px 10px -2px rgba(6, 46, 33, 0.08), 0 2px 4px -2px rgba(6, 46, 33, 0.05);
+    /* 6. BRAND ELEVATION & SHADOWS (Neutral soft light shadows) */
+    --rv-shd-btn: 0 1px 2px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    --rv-shd-active: inset 0 2px 4px rgba(0, 0, 0, 0.12);
+    --rv-shd-input: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+    --rv-shd-pop: 0 10px 28px rgba(0, 0, 0, 0.10), 0 2px 6px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.06);
+    --rv-shadow-md: 0 4px 10px -2px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
     --rv-shd-lg: var(--rv-shd-pop);
 
     /* 7. SYSTEM & COMPONENT ALIASES */
-    --rv-bdr: #D3E1DA;
+    --rv-bdr: #e0e0e0;
     --rv-border-color: var(--rv-bdr);
     --rv-text-default: var(--rv-neutral-50);
     --rv-color-primary: var(--rv-brand-primary);
@@ -85,7 +85,7 @@
     --rv-bg-base: var(--rv-neutral-500);
     --rv-bg-card: var(--rv-neutral-400);
     --rv-bg-active: var(--rv-neutral-300);
-    --rv-border-subtle: #DCE7E2;
+    --rv-border-subtle: #ebebeb;
 
     /* 7c. TYPOGRAPHY ALIASES */
     --rv-font-family: var(--rv-font-family-default);
@@ -93,7 +93,7 @@
     --rv-lh-normal: 1.5;
 
     /* 7d. ELEVATION ALIASES */
-    --rv-shadow-sm: 0 1px 3px rgba(6, 46, 33, 0.08);
+    --rv-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.07);
 
     /* 7e. GEOMETRY ALIASES */
     --rv-radius-full: 9999px;
@@ -102,21 +102,21 @@
     --rv-color-scheme: light;
     --rv-bg-hover: var(--rv-bg-active);
     --rv-input-bg: var(--rv-bg-card);
-    --rv-surface-glass: linear-gradient(to bottom, rgba(255, 255, 255, 0.94), rgba(242, 247, 244, 0.98));
-    --rv-surface-glass-border: rgba(4, 120, 87, 0.14);
-    --rv-surface-glass-sheen: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(4, 120, 87, 0.08) 30%, transparent 60%);
+    --rv-surface-glass: linear-gradient(to bottom, rgba(255, 255, 255, 0.94), rgba(245, 245, 245, 0.98));
+    --rv-surface-glass-border: rgba(0, 0, 0, 0.10);
+    --rv-surface-glass-sheen: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(0, 0, 0, 0.04) 30%, transparent 60%);
     --rv-surface-floating: rgba(255, 255, 255, 0.92);
-    --rv-surface-pill: rgba(11, 34, 26, 0.92);
-    --rv-surface-tint-subtle: rgba(4, 120, 87, 0.07);
-    --rv-surface-tint: rgba(4, 120, 87, 0.10);
-    --rv-surface-tint-strong: rgba(6, 46, 33, 0.18);
-    --rv-divider-subtle: rgba(6, 46, 33, 0.12);
-    --rv-backdrop: rgba(6, 32, 24, 0.36);
+    --rv-surface-pill: rgba(23, 23, 23, 0.92);
+    --rv-surface-tint-subtle: rgba(0, 0, 0, 0.04);
+    --rv-surface-tint: rgba(0, 0, 0, 0.07);
+    --rv-surface-tint-strong: rgba(0, 0, 0, 0.14);
+    --rv-divider-subtle: rgba(0, 0, 0, 0.10);
+    --rv-backdrop: rgba(0, 0, 0, 0.36);
     --rv-tooltip-bg: var(--rv-neutral-50);
     --rv-tooltip-text: var(--rv-white);
-    --rv-shd-panel: 0 8px 28px rgba(6, 46, 33, 0.10), 0 2px 8px rgba(6, 46, 33, 0.06);
-    --rv-shd-sheet: 0 -10px 32px rgba(6, 46, 33, 0.14);
-    --rv-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23526B61' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    --rv-shd-panel: 0 8px 28px rgba(0, 0, 0, 0.09), 0 2px 8px rgba(0, 0, 0, 0.05);
+    --rv-shd-sheet: 0 -10px 32px rgba(0, 0, 0, 0.12);
+    --rv-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 
     /* 8. SPACING SCALE & LAYOUT DIMENSIONS */
     --rv-space-xs: 4px;
